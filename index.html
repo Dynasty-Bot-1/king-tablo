@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#0f172a">
+<title>King Skor Tablosu</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<meta name="apple-mobile-web-app-title" content="King">
+<!-- Tailwind 3.4.16, önceden derlendi: internet gerektirmez -->
+<style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.16 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0}.bottom-0{bottom:0}.bottom-8{bottom:2rem}.left-0{left:0}.left-1\/2{left:50%}.top-0{top:0}.z-10{z-index:10}.z-20{z-index:20}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.-mb-2{margin-bottom:-.5rem}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-12{height:3rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-20{height:5rem}.h-24{height:6rem}.h-9{height:2.25rem}.h-\[100dvh\]{height:100dvh}.max-h-\[94dvh\]{max-height:94dvh}.min-h-\[5\.5rem\]{min-height:5.5rem}.w-14{width:3.5rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0}.min-w-\[6\.5rem\]{min-width:6.5rem}.min-w-\[9rem\]{min-width:9rem}.max-w-\[10rem\]{max-width:10rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.border-separate{border-collapse:separate}.border-spacing-0{--tw-border-spacing-x:0px;--tw-border-spacing-y:0px;border-spacing:var(--tw-border-spacing-x) var(--tw-border-spacing-y)}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.translate-y-4{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-4{--tw-translate-y:1rem}.cursor-pointer{cursor:pointer}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-end{align-items:flex-end}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-x-4{-moz-column-gap:1rem;column-gap:1rem}.gap-x-6{-moz-column-gap:1.5rem;column-gap:1.5rem}.gap-y-1{row-gap:.25rem}.gap-y-2{row-gap:.5rem}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.overflow-auto{overflow:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:.75rem}.rounded-t-3xl{border-top-left-radius:1.5rem;border-top-right-radius:1.5rem}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-4{border-bottom-width:4px}.border-t{border-top-width:1px}.border-t-4{border-top-width:4px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77/var(--tw-border-opacity,1))}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208/var(--tw-border-opacity,1))}.border-emerald-600{--tw-border-opacity:1;border-color:rgb(5 150 105/var(--tw-border-opacity,1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211/var(--tw-border-opacity,1))}.border-rose-600{--tw-border-opacity:1;border-color:rgb(225 29 72/var(--tw-border-opacity,1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-900{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/60{background-color:rgba(15,23,42,.6)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-3{padding:.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-3{padding-bottom:.75rem}.pb-5{padding-bottom:1.25rem}.pt-5{padding-top:1.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-tight{line-height:1.25}.tracking-\[0\.3em\]{letter-spacing:.3em}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.\!text-amber-700{--tw-text-opacity:1!important;color:rgb(180 83 9/var(--tw-text-opacity,1))!important}.\!text-slate-300{--tw-text-opacity:1!important;color:rgb(203 213 225/var(--tw-text-opacity,1))!important}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105/var(--tw-text-opacity,1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59/var(--tw-text-opacity,1))}.text-rose-100{--tw-text-opacity:1;color:rgb(255 228 230/var(--tw-text-opacity,1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.text-rose-500{--tw-text-opacity:1;color:rgb(244 63 94/var(--tw-text-opacity,1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-90{opacity:.9}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.focus\:border-slate-900:focus{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity,1))}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95}.active\:scale-95:active,.active\:scale-\[0\.98\]:active{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:scale-\[0\.98\]:active{--tw-scale-x:0.98;--tw-scale-y:0.98}.active\:bg-amber-100:active{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.active\:bg-slate-200:active{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.disabled\:pointer-events-none:disabled{pointer-events:none}.disabled\:bg-slate-300:disabled{--tw-bg-opacity:1;background-color:rgb(203 213 225/var(--tw-bg-opacity,1))}.disabled\:opacity-25:disabled{opacity:.25}.disabled\:opacity-30:disabled{opacity:.3}@media (min-width:640px){.sm\:h-14{height:3.5rem}.sm\:max-w-3xl{max-width:48rem}.sm\:items-center{align-items:center}.sm\:gap-3{gap:.75rem}.sm\:rounded-3xl{border-radius:1.5rem}.sm\:p-10{padding:2.5rem}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:text-6xl{font-size:3.75rem;line-height:1}}@media (min-width:768px){.md\:inline{display:inline}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}</style>
+<style>
+  html, body { height: 100%; }
+  body {
+    touch-action: manipulation;              /* çift dokunma zoom'unu engelle */
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+    font-family: ui-sans-serif, -apple-system, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+  }
+  button { -webkit-user-select: none; user-select: none; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  .sticky-col { position: sticky; left: 0; z-index: 5; }
+  .picker { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }
+  @media (max-width: 639px) { .picker.wide { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+</style>
+</head>
+<body class="bg-slate-100 text-slate-900 antialiased">
+<div id="app" class="h-[100dvh] flex flex-col"></div>
+<div id="modal-root"></div>
+<div id="toast"
+     class="fixed left-1/2 -translate-x-1/2 bottom-8 z-50 px-6 py-4 rounded-2xl bg-slate-900 text-white text-lg font-semibold shadow-2xl
+            pointer-events-none opacity-0 translate-y-4 transition-all duration-300"
+     style="margin-bottom: env(safe-area-inset-bottom)"></div>
+
+<script>
+// ---------------------------------------------------------------------------
+// Oyun tanımları
+// ---------------------------------------------------------------------------
+const TOTAL_HANDS = 20;
+const CEZA_PER_PLAYER = 3;
+const KOZ_PER_PLAYER = 2;
+const CEZA_TYPE_LIMIT = 2;          // 6 ceza x 2 = 12 ceza eli
+const STORAGE_KEY = 'king-skor-v1';
+const HISTORY_LIMIT = 60;
+
+const GAMES = {
+  rifki:   { name: 'Rıfkı',       cat: 'ceza', per: -320, total: 1,  unit: 'Kupa Papazı', desc: 'Kupa Papazı −320' },
+  el:      { name: 'El Almaz',    cat: 'ceza', per: -50,  total: 13, unit: 'el',          desc: 'Her el −50' },
+  kupa:    { name: 'Kupa Almaz',  cat: 'ceza', per: -30,  total: 13, unit: 'kupa',        desc: 'Her kupa −30' },
+  kiz:     { name: 'Kız Almaz',   cat: 'ceza', per: -100, total: 4,  unit: 'kız',         desc: 'Her kız −100' },
+  erkek:   { name: 'Erkek Almaz', cat: 'ceza', per: -60,  total: 8,  unit: 'erkek',       desc: 'Her vale/papaz −60' },
+  soniki:  { name: 'Son İki',     cat: 'ceza', per: -180, total: 2,  unit: 'el',          desc: 'Son 2 el, her biri −180' },
+  maca:    { name: 'Maça',  cat: 'koz', per: 50, total: 13, unit: 'el', suit: '♠', red: false },
+  sinek:   { name: 'Sinek', cat: 'koz', per: 50, total: 13, unit: 'el', suit: '♣', red: false },
+  karo:    { name: 'Karo',  cat: 'koz', per: 50, total: 13, unit: 'el', suit: '♦', red: true },
+  kupaKoz: { name: 'Kupa',  cat: 'koz', per: 50, total: 13, unit: 'el', suit: '♥', red: true },
+};
+const CEZA_KEYS = Object.keys(GAMES).filter(k => GAMES[k].cat === 'ceza');
+const KOZ_KEYS  = Object.keys(GAMES).filter(k => GAMES[k].cat === 'koz');
+
+// ---------------------------------------------------------------------------
+// Durum
+// ---------------------------------------------------------------------------
+const freshState = (players = ['', '', '', ''], starter = 0) => ({
+  phase: 'setup',
+  players,
+  starter,                          // ilk eli söyleyen oyuncu
+  hands: Array(TOTAL_HANDS).fill(null),
+  history: [],
+});
+
+let state = load() || freshState();
+let modal = null; // { index, chooser, type, counts, touched }
+
+function load() {
+  try {
+    const s = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    if (s && Array.isArray(s.players) && Array.isArray(s.hands) && s.hands.length === TOTAL_HANDS) {
+      s.history = Array.isArray(s.history) ? s.history : [];
+      s.starter = Number.isInteger(s.starter) ? s.starter : 0;
+      return s;
+    }
+  } catch (e) {}
+  return null;
+}
+function save() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+}
+function pushHistory() {
+  state.history.push(JSON.stringify(state.hands));
+  if (state.history.length > HISTORY_LIMIT) state.history.shift();
+}
+
+// ---------------------------------------------------------------------------
+// Yardımcılar
+// ---------------------------------------------------------------------------
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmt = n => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n).toLocaleString('tr-TR');
+const scoreCls = n => n > 0 ? 'text-emerald-600' : n < 0 ? 'text-rose-600' : 'text-slate-300';
+const sum = arr => arr.reduce((a, b) => a + b, 0);
+// Eksideki oyuncunun 0 veya üstüne çıkması için kozda alması gereken el sayısı (her el +50)
+const handsToPositive = v => Math.ceil(-v / GAMES.maca.per);
+
+function totals() {
+  const t = [0, 0, 0, 0];
+  state.hands.forEach(h => h && h.scores.forEach((s, i) => (t[i] += s)));
+  return t;
+}
+
+// Söyleme sırası oturma sırasına göre her elde bir sonraki oyuncuya geçer
+const chooserOf = i => (state.starter + i) % 4;
+
+// Seçim haklarını say (düzenlenen el hariç)
+function usage(exclude = -1) {
+  const players = [0, 1, 2, 3].map(() => ({ ceza: 0, koz: 0 }));
+  const types = {};
+  state.hands.forEach((h, i) => {
+    if (!h || i === exclude) return;
+    players[chooserOf(i)][GAMES[h.type].cat]++;
+    types[h.type] = (types[h.type] || 0) + 1;
+  });
+  return { players, types };
+}
+
+function blockReason(u, chooser, type) {
+  const g = GAMES[type];
+  if (g.cat === 'ceza') {
+    if ((u.types[type] || 0) >= CEZA_TYPE_LIMIT) return 'Hepsi oynandı';
+    if (u.players[chooser].ceza >= CEZA_PER_PLAYER) return 'Ceza hakkı bitti';
+  } else if (u.players[chooser].koz >= KOZ_PER_PLAYER) {
+    return 'Koz hakkı bitti';
+  }
+  return null;
+}
+
+function gameLabel(type) {
+  const g = GAMES[type];
+  if (g.cat === 'koz') {
+    return `<span class="${g.red ? 'text-rose-600' : 'text-slate-900'}">${g.suit}</span> ${g.name} Koz`;
+  }
+  return g.name;
+}
+
+let toastTimer;
+function toast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.remove('opacity-0', 'translate-y-4');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.add('opacity-0', 'translate-y-4'), 2200);
+}
+
+// ---------------------------------------------------------------------------
+// Ekranlar
+// ---------------------------------------------------------------------------
+const app = document.getElementById('app');
+const modalRoot = document.getElementById('modal-root');
+
+function render() {
+  state.phase === 'setup' ? renderSetup() : renderGame();
+  renderModal();
+}
+
+function renderSetup() {
+  app.innerHTML = `
+  <main class="flex-1 overflow-auto flex items-center justify-center p-4 sm:p-8">
+    <form id="setup-form" class="w-full max-w-xl bg-white rounded-3xl shadow-xl p-6 sm:p-10 space-y-6" autocomplete="off">
+      <div class="text-center">
+        <div class="text-5xl tracking-[0.3em]">♠<span class="text-rose-600">♥</span>♣<span class="text-rose-600">♦</span></div>
+        <h1 class="text-5xl sm:text-6xl font-black tracking-tight mt-3">King</h1>
+        <p class="text-slate-500 text-lg mt-2 font-medium">Skor Tablosu · 20 el · Herkese 3 ceza, 2 koz</p>
+      </div>
+      <p class="text-base text-slate-500 font-medium -mb-2">Oyuncuları masadaki oturma sırasına göre yazın. Söyleme sırası bu sırayla döner.</p>
+      <div class="space-y-4">
+        ${state.players.map((n, i) => `
+          <label class="block">
+            <span class="text-sm font-bold uppercase tracking-wider text-slate-500">${i + 1}. Oyuncu</span>
+            <input name="p${i}" value="${esc(n)}" placeholder="Oyuncu ${i + 1}" maxlength="16"
+                   autocapitalize="words" enterkeyhint="${i < 3 ? 'next' : 'go'}"
+                   class="mt-1 w-full h-16 px-5 rounded-2xl border-2 border-slate-200 bg-slate-50 text-2xl font-semibold
+                          focus:outline-none focus:border-slate-900 focus:bg-white transition" />
+          </label>`).join('')}
+      </div>
+      <div>
+        <span class="text-sm font-bold uppercase tracking-wider text-slate-500">İlk eli kim söylüyor?</span>
+        <div class="mt-2 grid grid-cols-2 gap-3">
+          ${[0, 1, 2, 3].map(i => `<button type="button" data-starter="${i}"></button>`).join('')}
+        </div>
+      </div>
+      <button type="submit"
+              class="w-full h-20 rounded-2xl bg-slate-900 text-white text-2xl font-bold active:scale-[0.98] transition shadow-lg">
+        Oyunu Başlat
+      </button>
+    </form>
+  </main>`;
+
+  const form = document.getElementById('setup-form');
+  const nameOf = i => form[`p${i}`].value.trim() || `Oyuncu ${i + 1}`;
+  let starter = state.starter;
+  const paintStarter = () => form.querySelectorAll('[data-starter]').forEach(b => {
+    const i = +b.dataset.starter;
+    b.textContent = nameOf(i);
+    b.className = 'h-16 px-3 rounded-2xl border-2 text-xl font-bold truncate transition active:scale-95 '
+      + (i === starter ? 'bg-slate-900 border-slate-900 text-white' : 'bg-white border-slate-200');
+  });
+  paintStarter();
+  form.addEventListener('input', paintStarter);
+  form.addEventListener('click', e => {
+    const b = e.target.closest('[data-starter]');
+    if (b) { starter = +b.dataset.starter; paintStarter(); }
+  });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const names = [0, 1, 2, 3].map(nameOf);
+    state = freshState(names, starter);
+    state.phase = 'game';
+    save();
+    render();
+  });
+}
+
+function renderGame() {
+  const prevScroll = document.getElementById('scroller')?.scrollTop || 0;
+  const t = totals();
+  const u = usage();
+  const next = state.hands.findIndex(h => !h);
+  const played = state.hands.filter(Boolean).length;
+  const done = next === -1;
+  const best = Math.max(...t);
+  const nextChooser = done ? -1 : chooserOf(next);
+
+  const rows = state.hands.map((h, i) => {
+    const zebra = i % 2 ? 'bg-white' : 'bg-slate-50';
+    const numCell = cls => `<td class="sticky-col ${cls} w-14 text-center text-lg font-bold text-slate-400 border-b border-slate-200">${i + 1}</td>`;
+    if (h) {
+      return `
+      <tr data-action="open" data-index="${i}" class="${zebra} cursor-pointer active:bg-slate-200 transition-colors">
+        ${numCell(zebra)}
+        <td class="px-3 py-3 border-b border-slate-200 min-w-[9rem]">
+          <div class="font-bold text-lg leading-tight whitespace-nowrap">${gameLabel(h.type)}</div>
+          <div class="text-sm text-slate-500 font-medium truncate">Söyleyen: ${esc(state.players[chooserOf(i)])}</div>
+        </td>
+        ${h.scores.map(s => `
+          <td class="px-2 py-3 text-center text-2xl font-extrabold tabular border-b border-slate-200 ${scoreCls(s)}">${s ? fmt(s) : '·'}</td>`).join('')}
+      </tr>`;
+    }
+    if (i === next) {
+      return `
+      <tr data-action="open" data-index="${i}" class="bg-amber-50 cursor-pointer active:bg-amber-100" id="next-row">
+        ${numCell('bg-amber-50 !text-amber-700')}
+        <td colspan="5" class="px-3 py-4 border-b border-amber-200">
+          <span class="inline-flex items-center gap-3 text-lg font-bold text-amber-800">
+            <span class="w-9 h-9 rounded-full bg-amber-400 text-white flex items-center justify-center text-2xl leading-none">+</span>
+            El gir · Söyleyen: ${esc(state.players[chooserOf(i)])}
+          </span>
+        </td>
+      </tr>`;
+    }
+    return `
+    <tr data-action="locked" class="${zebra}">
+      ${numCell(zebra + ' !text-slate-300')}
+      <td colspan="5" class="px-3 py-4 border-b border-slate-200 text-sm font-semibold text-slate-300">Söyleyen: ${esc(state.players[chooserOf(i)])}</td>
+    </tr>`;
+  }).join('');
+
+  let banner = '';
+  if (done) {
+    const ranking = [0, 1, 2, 3].sort((a, b) => t[b] - t[a]);
+    banner = `
+    <div class="bg-emerald-600 text-white px-4 py-4 flex flex-wrap items-center gap-x-6 gap-y-2">
+      <div class="text-2xl font-black">🏆 Oyun bitti! Kazanan: ${esc(state.players[ranking[0]])}</div>
+      <div class="flex flex-wrap gap-x-4 text-lg font-semibold opacity-90">
+        ${ranking.map((p, r) => `<span>${r + 1}. ${esc(state.players[p])} <span class="tabular">${fmt(t[p])}</span></span>`).join('')}
+      </div>
+    </div>`;
+  }
+
+  const btn = 'h-14 px-4 sm:px-5 rounded-2xl text-lg font-bold active:scale-95 transition disabled:opacity-30 disabled:pointer-events-none whitespace-nowrap';
+
+  app.innerHTML = `
+  <header class="flex items-center gap-2 sm:gap-3 px-4 py-3 bg-white border-b border-slate-200"
+          style="padding-top: max(0.75rem, env(safe-area-inset-top))">
+    <div class="flex-1 min-w-0">
+      <h1 class="text-3xl font-black tracking-tight leading-none">King</h1>
+      <p class="text-slate-500 font-semibold mt-1 truncate">${done ? 'Oyun bitti' : `${next + 1}. el sırada`} · ${played}/${TOTAL_HANDS}</p>
+    </div>
+    <button data-action="undo" ${state.history.length ? '' : 'disabled'} class="${btn} bg-slate-900 text-white">
+      ↶ <span class="hidden md:inline">Son Hamleyi</span> Geri Al
+    </button>
+    <button data-action="reset" class="${btn} bg-slate-100 text-slate-900 border-2 border-slate-200">Sıfırla</button>
+    <button data-action="newgame" class="${btn} bg-slate-100 text-slate-900 border-2 border-slate-200">Yeni Oyun</button>
+  </header>
+  ${banner}
+  <main id="scroller" class="flex-1 overflow-auto bg-white">
+    <table class="w-full border-separate border-spacing-0">
+      <thead>
+        <tr>
+          <th class="sticky top-0 left-0 z-20 bg-slate-900 text-slate-400 text-sm font-bold px-2 py-3 w-14">#</th>
+          <th class="sticky top-0 z-10 bg-slate-900 text-slate-400 text-sm font-bold uppercase tracking-wider text-left px-3 py-3">Oyun</th>
+          ${state.players.map((n, p) => `
+            <th class="sticky top-0 z-10 bg-slate-900 text-white px-2 py-3 min-w-[6.5rem] ${p === nextChooser ? 'border-b-4 border-amber-400' : ''}">
+              <div class="text-xl font-extrabold truncate max-w-[10rem] mx-auto ${p === nextChooser ? 'text-amber-300' : ''}">${esc(n)}</div>
+              <div class="text-xs font-semibold text-slate-400 mt-0.5 whitespace-nowrap">
+                ${CEZA_PER_PLAYER - u.players[p].ceza} ceza · ${KOZ_PER_PLAYER - u.players[p].koz} koz
+              </div>
+              ${p === nextChooser ? '<div class="text-xs font-black text-amber-400 uppercase tracking-wider mt-0.5">Söylüyor</div>' : ''}
+            </th>`).join('')}
+        </tr>
+      </thead>
+      <tbody>${rows}</tbody>
+      <tfoot>
+        <tr>
+          <td class="sticky bottom-0 left-0 z-20 bg-slate-900 border-t-4 border-amber-400"></td>
+          <td class="sticky bottom-0 z-10 bg-slate-900 text-white text-xl font-black px-3 py-4 border-t-4 border-amber-400">TOPLAM</td>
+          ${t.map(v => `
+            <td class="sticky bottom-0 z-10 bg-slate-900 text-center px-2 py-4 border-t-4 border-amber-400"
+                style="padding-bottom: max(1rem, env(safe-area-inset-bottom))">
+              <div class="text-3xl font-black tabular ${v > 0 ? 'text-emerald-400' : v < 0 ? 'text-rose-400' : 'text-white'}">${fmt(v)}</div>
+              ${v < 0 ? `<div class="text-sm font-bold text-slate-300 whitespace-nowrap">${handsToPositive(v)} ele çıkar</div>` : ''}
+              ${played && v === best ? '<div class="text-xs font-bold text-amber-400 uppercase tracking-wider">Lider</div>' : ''}
+            </td>`).join('')}
+        </tr>
+      </tfoot>
+    </table>
+  </main>`;
+  document.getElementById('scroller').scrollTop = prevScroll;
+}
+
+// ---------------------------------------------------------------------------
+// El giriş modalı
+// ---------------------------------------------------------------------------
+function openModal(i) {
+  const h = state.hands[i];
+  modal = h
+    ? { index: i, chooser: chooserOf(i), type: h.type, counts: [...h.counts], touched: [true, true, true, true] }
+    : { index: i, chooser: chooserOf(i), type: null, counts: [0, 0, 0, 0], touched: [false, false, false, false] };
+  renderModal();
+}
+function closeModal() {
+  modal = null;
+  renderModal();
+}
+function resetCounts() {
+  modal.counts = [0, 0, 0, 0];
+  modal.touched = [false, false, false, false];
+}
+
+// Üç oyuncu seçildiyse kalan adet dördüncüye otomatik yazılır
+function autoPlayer() {
+  const untouched = [0, 1, 2, 3].filter(i => !modal.touched[i]);
+  return untouched.length === 1 ? untouched[0] : -1;
+}
+function setCount(p, v) {
+  modal.counts[p] = v;
+  modal.touched[p] = true;
+  const a = autoPlayer();
+  if (a !== -1) {
+    modal.counts[a] = Math.max(0, GAMES[modal.type].total - sum(modal.counts.filter((_, i) => i !== a)));
+  }
+}
+
+function renderModal() {
+  const prevScroll = modalRoot.querySelector('[data-scroll]')?.scrollTop || 0;
+  if (!modal) { modalRoot.innerHTML = ''; return; }
+
+  const u = usage(modal.index);
+  const g = modal.type ? GAMES[modal.type] : null;
+  const editing = !!state.hands[modal.index];
+  const dealt = sum(modal.counts);
+  const remaining = g ? g.total - dealt : 0;
+
+  const sectionTitle = txt => `<h3 class="text-sm font-bold uppercase tracking-wider text-slate-500 mb-3">${txt}</h3>`;
+
+  const cu = u.players[modal.chooser];
+
+  const cezaBtns = CEZA_KEYS.map(k => {
+    const gg = GAMES[k];
+    const reason = blockReason(u, modal.chooser, k);
+    const active = modal.type === k;
+    const left = CEZA_TYPE_LIMIT - (u.types[k] || 0);
+    return `
+    <button data-action="type" data-type="${k}" ${reason ? 'disabled' : ''}
+            class="min-h-[5.5rem] px-4 py-3 rounded-2xl border-2 text-left transition active:scale-95 disabled:opacity-30 disabled:pointer-events-none
+                   ${active ? 'bg-rose-600 border-rose-600 text-white' : 'bg-rose-50 border-rose-200 text-rose-900'}">
+      <div class="text-xl font-extrabold">${gg.name}</div>
+      <div class="text-sm font-semibold ${active ? 'text-rose-100' : 'text-rose-700'}">${gg.desc}</div>
+      <div class="text-xs font-bold mt-1 ${active ? 'text-rose-100' : 'text-rose-500'}">${reason || `${left} tane kaldı`}</div>
+    </button>`;
+  }).join('');
+
+  const kozBtns = KOZ_KEYS.map(k => {
+    const gg = GAMES[k];
+    const reason = blockReason(u, modal.chooser, k);
+    const active = modal.type === k;
+    return `
+    <button data-action="type" data-type="${k}" ${reason ? 'disabled' : ''}
+            class="min-h-[5.5rem] rounded-2xl border-2 flex flex-col items-center justify-center transition active:scale-95 disabled:opacity-30 disabled:pointer-events-none
+                   ${active ? 'bg-emerald-600 border-emerald-600 text-white' : 'bg-emerald-50 border-emerald-200 text-emerald-900'}">
+      <div class="text-4xl leading-none ${!active && gg.red ? 'text-rose-600' : ''}">${gg.suit}</div>
+      <div class="text-lg font-extrabold mt-1">${gg.name}</div>
+    </button>`;
+  }).join('');
+
+  let entry = '';
+  if (g && modal.type === 'rifki') {
+    entry = `
+    <section>
+      ${sectionTitle('Kupa Papazını kim aldı? (−320 otomatik yazılır)')}
+      <div class="grid grid-cols-2 gap-3">
+        ${state.players.map((n, p) => `
+          <button data-action="rifki" data-p="${p}"
+                  class="h-24 rounded-2xl border-2 text-2xl font-extrabold transition active:scale-95
+                         ${modal.counts[p] ? 'bg-rose-600 border-rose-600 text-white' : 'bg-white border-slate-200'}">
+            ${esc(n)}
+          </button>`).join('')}
+      </div>
+    </section>`;
+  } else if (g) {
+    const auto = autoPlayer();
+    const n = g.total + 1; // 0..total
+    entry = `
+    <section>
+      <div class="flex items-end justify-between gap-3 mb-1">
+        <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500">Kim kaç ${g.unit} aldı? · ${g.cat === 'koz' ? 'Her el +50' : g.desc}</h3>
+        <span class="text-2xl font-black tabular ${remaining === 0 ? 'text-emerald-600' : 'text-amber-600'}">${dealt} / ${g.total}</span>
+      </div>
+      <p class="text-sm text-slate-500 font-medium mb-3">Üç oyuncunun sayısını seçin, kalanı dördüncü oyuncuya otomatik yazılır.</p>
+      <div class="space-y-3">
+        ${state.players.map((name, p) => {
+          const c = modal.counts[p];
+          const pts = c * g.per;
+          const isAuto = p === auto;
+          const shown = modal.touched[p] || isAuto;
+          const max = g.total - sum(modal.counts.filter((_, i) => i !== p && i !== auto));
+          return `
+          <div class="p-3 rounded-2xl border-2 ${isAuto ? 'bg-amber-50 border-amber-300' : 'bg-slate-50 border-slate-100'}">
+            <div class="flex items-baseline justify-between gap-3 mb-2">
+              <div class="text-xl font-bold truncate">${esc(name)}${isAuto ? ' <span class="text-sm font-semibold text-amber-700">otomatik</span>' : ''}</div>
+              <div class="text-xl font-extrabold tabular whitespace-nowrap ${shown ? scoreCls(pts) : 'text-slate-300'}">
+                ${shown ? `${c} ${g.unit} · ${fmt(pts)}` : 'seçilmedi'}
+              </div>
+            </div>
+            <div class="picker ${n > 9 ? 'wide' : ''} gap-1.5" style="--n:${n}">
+              ${Array.from({ length: n }, (_, v) => `
+                <button data-action="set" data-p="${p}" data-v="${v}" ${v > max ? 'disabled' : ''}
+                        class="h-12 sm:h-14 rounded-xl text-xl font-bold tabular transition active:scale-95 disabled:opacity-25 disabled:pointer-events-none
+                               ${shown && v === c ? 'bg-slate-900 text-white' : 'bg-white border-2 border-slate-200'}">${v}</button>`).join('')}
+            </div>
+          </div>`;
+        }).join('')}
+      </div>
+    </section>`;
+  }
+
+  const footer = g && modal.type !== 'rifki' ? `
+    <div class="flex gap-3 p-4 border-t border-slate-200" style="padding-bottom: max(1rem, env(safe-area-inset-bottom))">
+      <button data-action="clear" class="h-16 px-5 rounded-2xl bg-slate-100 text-lg font-bold active:scale-95 transition">Temizle</button>
+      <button data-action="commit" ${remaining === 0 ? '' : 'disabled'}
+              class="flex-1 h-16 rounded-2xl bg-emerald-600 text-white text-xl font-bold active:scale-[0.98] transition disabled:bg-slate-300">
+        ${remaining === 0 ? (editing ? 'Değişikliği Kaydet' : 'Kaydet') : `${remaining} ${g.unit} daha dağıtılmalı`}
+      </button>
+    </div>` : '';
+
+  modalRoot.innerHTML = `
+  <div data-action="backdrop" class="fixed inset-0 z-40 bg-slate-900/60 backdrop-blur-sm flex items-end sm:items-center justify-center sm:p-6">
+    <div class="bg-white w-full sm:max-w-3xl rounded-t-3xl sm:rounded-3xl max-h-[94dvh] flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between px-5 pt-5 pb-3">
+        <h2 class="text-3xl font-black">${modal.index + 1}. El${editing ? ' <span class="text-lg font-bold text-slate-400">düzenleniyor</span>' : ''}</h2>
+        <button data-action="close" class="w-14 h-14 rounded-full bg-slate-100 text-2xl font-bold active:scale-95" aria-label="Kapat">✕</button>
+      </div>
+      <div data-scroll class="overflow-y-auto px-5 pb-5 space-y-6" style="-webkit-overflow-scrolling: touch">
+        <div class="rounded-2xl bg-slate-100 px-4 py-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+          <div class="text-xl font-bold">Söyleyen: ${esc(state.players[modal.chooser])}</div>
+          <div class="text-base font-semibold text-slate-500">${CEZA_PER_PLAYER - cu.ceza} ceza · ${KOZ_PER_PLAYER - cu.koz} koz hakkı kaldı</div>
+        </div>
+        <section>
+          ${sectionTitle('Cezalar')}
+          <div class="grid grid-cols-2 md:grid-cols-3 gap-3">${cezaBtns}</div>
+        </section>
+        <section>
+          ${sectionTitle('Koz (her el +50)')}
+          <div class="grid grid-cols-4 gap-3">${kozBtns}</div>
+        </section>
+        ${entry}
+      </div>
+      ${footer}
+    </div>
+  </div>`;
+
+  // Yeniden çizimde kaydırma konumunu koru; yeni oyun seçildiyse giriş bölümüne kaydır
+  modalRoot.querySelector('[data-scroll]').scrollTop = prevScroll;
+  if (g && modal._scrollToEntry) {
+    modal._scrollToEntry = false;
+    modalRoot.querySelector('section:last-of-type').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
+
+function commitHand() {
+  const g = GAMES[modal.type];
+  if (sum(modal.counts) !== g.total) { toast(`Toplam ${g.total} ${g.unit} olmalı`); return; }
+  const idx = modal.index;
+  pushHistory();
+  state.hands[idx] = {
+    type: modal.type,
+    chooser: modal.chooser,
+    counts: [...modal.counts],
+    scores: modal.counts.map(c => c * g.per || 0),
+  };
+  save();
+  modal = null;
+  render();
+  toast(`${idx + 1}. el kaydedildi`);
+  const nr = document.getElementById('next-row');
+  if (nr) nr.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+// ---------------------------------------------------------------------------
+// Olaylar
+// ---------------------------------------------------------------------------
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-action]');
+  if (!el || el.disabled) return;
+  const a = el.dataset.action;
+  const p = el.dataset.p !== undefined ? +el.dataset.p : null;
+
+  switch (a) {
+    case 'open':
+      openModal(+el.dataset.index);
+      break;
+    case 'locked': {
+      const next = state.hands.findIndex(h => !h);
+      toast(`Önce ${next + 1}. eli girin`);
+      break;
+    }
+    case 'undo': {
+      const prev = state.history.pop();
+      if (prev === undefined) return;
+      state.hands = JSON.parse(prev);
+      save(); render();
+      toast('Son hamle geri alındı');
+      break;
+    }
+    case 'reset':
+      if (confirm('Tüm el puanları silinecek. Oyuncular aynı kalacak. Emin misiniz?\n(“Geri Al” ile geri getirebilirsiniz.)')) {
+        pushHistory();
+        state.hands = Array(TOTAL_HANDS).fill(null);
+        save(); render();
+        toast('Skor tablosu sıfırlandı');
+      }
+      break;
+    case 'newgame':
+      if (confirm('Mevcut oyun tamamen silinecek ve oyuncu giriş ekranına dönülecek. Emin misiniz?')) {
+        state = freshState(state.players, state.starter);
+        save(); render();
+      }
+      break;
+
+    // --- modal ---
+    case 'backdrop':
+      if (e.target === el) closeModal();
+      break;
+    case 'close':
+      closeModal();
+      break;
+    case 'type':
+      if (modal.type !== el.dataset.type) {
+        modal.type = el.dataset.type;
+        resetCounts();
+        modal._scrollToEntry = true;
+      }
+      renderModal();
+      break;
+    case 'rifki':
+      modal.counts = [0, 0, 0, 0];
+      modal.counts[p] = 1;
+      commitHand();
+      break;
+    case 'set':
+      setCount(p, +el.dataset.v);
+      renderModal();
+      break;
+    case 'clear':
+      resetCounts();
+      renderModal();
+      break;
+    case 'commit':
+      commitHand();
+      break;
+  }
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && modal) closeModal();
+});
+
+render();
+
+// Telefona kurulup internetsiz çalışabilmesi için (http://localhost veya https gerekir)
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+// Tarayıcı verileri kendiliğinden silmesin diye kalıcı depolama iste
+navigator.storage?.persist?.().catch(() => {});
+</script>
+</body>
+</html>
